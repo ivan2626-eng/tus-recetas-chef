@@ -18,7 +18,7 @@ API_MEALDB = "https://www.themealdb.com/api/json/v1/1/search.php?s="
 API_ELPERIODICO = "https://recetas.elperiodico.com/busqueda/q/"
 NAVEGADOR = {"User-Agent": "Mozilla/5.0 (compatible; TusRecetasChef/1.0)"}
 # Dirección de donación Electrum (Bitcoin). Cámbiala por la tuya cuando quieras.
-DIRECCION_DONACION = "bitcoin:bc1qtu-donacion-reemplazar-con-tu-direccion-electrum"
+DIRECCION_DONACION = "bitcoin:bc1q5amteyf72lzvwtsreq4swje52musen6x83qmly"
 
 TEMAS = {
     False: {"fondo": "#f6f7f2", "caja": "#ffffff", "texto": "#1f2a1f", "acento": "#2f6b45", "sobre": "#ffffff", "suave": "#5b6b5f"},
