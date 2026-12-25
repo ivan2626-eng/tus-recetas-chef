@@ -26,9 +26,8 @@ Las recetas se guardan en `~/recetario.json`.
 
 Gracias por las donaciones para seguir mejorando.
 
-Donación Bitcoin (Electrum): escanea el QR `donaciones_electrum_qr.png` o usa la dirección indicada en la app.
-
-> Nota: reemplaza la dirección de donación en `recetario.pyw` (`DIRECCION_DONACION`) por tu dirección real de Electrum antes de publicar.
+Donación Bitcoin (Electrum): **bc1q5amteyf72lzvwtsreq4swje52musen6x83qmly**  
+También puedes escanear el QR `donaciones_electrum_qr.png` o usar el botón **“Donar (Electrum)”** en la app.
 
 ## Licencia
 
